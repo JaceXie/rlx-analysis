@@ -148,9 +148,9 @@ td:first-child{font-weight:500;color:var(--heading)}
 .grade-badge.a{background:var(--green-bg);color:var(--green);border:2px solid var(--green)}
 .grade-badge.b{background:var(--blue-bg);color:var(--blue);border:2px solid var(--blue)}
 .grade-badge.c{background:var(--yellow-bg);color:var(--yellow);border:2px solid var(--yellow)}
-.decision-box{background:var(--surface);border:2px solid var(--green);border-radius:var(--radius-lg);padding:2rem;margin:1.5rem 0}
+.decision-box{background:var(--surface);border:2px solid var(--yellow);border-radius:var(--radius-lg);padding:2rem;margin:1.5rem 0}
 .decision-header{display:flex;align-items:center;gap:16px;margin-bottom:1.5rem}
-.decision-rating{font-family:'Noto Serif SC',serif;font-size:1.2rem;font-weight:700;padding:8px 20px;border-radius:var(--radius);background:var(--green-bg);color:var(--green)}
+.decision-rating{font-family:'Noto Serif SC',serif;font-size:1.2rem;font-weight:700;padding:8px 20px;border-radius:var(--radius);background:var(--yellow-bg);color:var(--yellow)}
 .decision-price{font-family:'JetBrains Mono',monospace}
 .decision-price .current{font-size:1.8rem;font-weight:700;color:var(--heading)}
 .decision-price .target{font-size:.82rem;color:var(--text-secondary)}
@@ -212,7 +212,7 @@ td:first-child{font-weight:500;color:var(--heading)}
     <div class="hero-stat"><div class="label">净现金</div><div class="value">$22.5亿</div><div class="change up">$1.84/ADS</div></div>
     <div class="hero-stat"><div class="label">PE (TTM)</div><div class="value">21.3x</div><div class="change down">Forward 14.7x</div></div>
     <div class="hero-stat"><div class="label">股息率</div><div class="value">5.2%</div><div class="change up">$0.11/ADS</div></div>
-    <div class="hero-stat"><div class="label">评级</div><div class="value" style="color:var(--green)">买入</div></div>
+    <div class="hero-stat"><div class="label">评级</div><div class="value" style="color:var(--yellow)">持有</div></div>
   </div>
 </section>
 
@@ -226,9 +226,9 @@ td:first-child{font-weight:500;color:var(--heading)}
 <!-- ══ Decision Summary ══ -->
 <section class="decision-summary" id="summary">
   <div class="ds-item"><div class="ds-label">巴菲特计分</div><div class="ds-value">25/36</div><div class="ds-note">B级 · 优秀公司</div></div>
-  <div class="ds-item"><div class="ds-label">投资评级</div><div class="ds-value rating-buy">买入</div><div class="ds-note">现金堡垒+增长</div></div>
-  <div class="ds-item"><div class="ds-label">12个月目标价</div><div class="ds-value">$3.20</div><div class="ds-note">基准情景 +50%</div></div>
-  <div class="ds-item"><div class="ds-label">首仓买入区间</div><div class="ds-value">$2.55</div><div class="ds-note">FV $3.20的80%</div></div>
+  <div class="ds-item"><div class="ds-label">投资评级</div><div class="ds-value rating-hold">持有</div><div class="ds-note">净利率下滑+退税取消</div></div>
+  <div class="ds-item"><div class="ds-label">12个月目标价</div><div class="ds-value">$2.70</div><div class="ds-note">基准情景 +27%</div></div>
+  <div class="ds-item"><div class="ds-label">首仓买入区间</div><div class="ds-value">$2.15</div><div class="ds-note">FV $2.70的80%</div></div>
   <div class="ds-item"><div class="ds-label">股息率</div><div class="ds-value">5.2%</div><div class="ds-note">$0.11/ADS 年度</div></div>
 </section>
 
@@ -511,7 +511,7 @@ td:first-child{font-weight:500;color:var(--heading)}
   </table></div>
   <div class="highlight-box">
     <div class="hl-label">综合合理价值</div>
-    <p style="font-size:.92rem"><strong>$2.60 - $4.00/ADS</strong>。当前$2.13提供了27%-50%的上行空间。关键的是，净现金$1.84/ADS提供了一个"硬底"——即使运营业务只值$0.5-1.0/ADS，你也很难亏钱（除非VIE结构被颠覆）。这是巴菲特最喜欢的"输了亏一点，赢了赚很多"的非对称赌注。</p>
+    <p style="font-size:.92rem"><strong>$2.30 - $3.20/ADS</strong>。净利率从31%压缩至&lt;20%，出口退税取消将进一步挤压5-10个百分点毛利率。前瞻NI ~$102M at 10x + $22.5亿现金 = $2.68/ADS。净现金$1.84/ADS仍提供"硬底"，但运营盈利能力下行使上方空间收窄。</p>
   </div>
 </section>
 
@@ -669,17 +669,17 @@ td:first-child{font-weight:500;color:var(--heading)}
   <h3>投资决策</h3>
   <div class="decision-box">
     <div class="decision-header">
-      <div class="decision-rating">买入</div>
-      <div class="decision-price"><div class="current">$2.13</div><div class="target">12个月目标价：$3.20（基准）</div></div>
+      <div class="decision-rating">持有</div>
+      <div class="decision-price"><div class="current">$2.13</div><div class="target">12个月目标价：$2.70（基准）</div></div>
     </div>
 
     <h3>12个月目标价</h3>
     <div class="table-wrapper"><table>
       <thead><tr><th>情景</th><th class="num">目标价</th><th class="num">概率</th><th>触发条件</th></tr></thead>
       <tbody>
-        <tr><td>乐观</td><td class="num">$3.50</td><td class="num">20%</td><td>欧洲M&A成功 + 中国监管放松 + 市场重新定价</td></tr>
-        <tr><td>基准</td><td class="num">$2.80</td><td class="num">50%</td><td>国际化持续增长 + 毛利率继续扩张 + 回购/分红</td></tr>
-        <tr><td>悲观</td><td class="num">$1.70</td><td class="num">30%</td><td>监管重大收紧 + 国际扩张失速</td></tr>
+        <tr><td>乐观</td><td class="num">$3.20</td><td class="num">20%</td><td>欧洲M&A成功 + 中国监管放松 + 市场重新定价</td></tr>
+        <tr><td>基准</td><td class="num">$2.70</td><td class="num">50%</td><td>国际化持续增长 + 毛利率继续扩张 + 回购/分红</td></tr>
+        <tr><td>悲观</td><td class="num">$1.85</td><td class="num">30%</td><td>监管重大收紧 + 国际扩张失速</td></tr>
       </tbody>
     </table></div>
 
@@ -687,15 +687,15 @@ td:first-child{font-weight:500;color:var(--heading)}
     <div class="table-wrapper"><table>
       <thead><tr><th>仓位</th><th class="num">价位</th><th class="num">比例</th><th>逻辑</th></tr></thead>
       <tbody>
-        <tr><td>首仓</td><td class="num">$2.55</td><td class="num">40%</td><td>FV $3.20的80%</td></tr>
-        <tr><td>二仓</td><td class="num">$2.25</td><td class="num">35%</td><td>FV $3.20的70%</td></tr>
-        <tr><td>三仓</td><td class="num">$1.90</td><td class="num">25%</td><td>深度折价加仓</td></tr>
+        <tr><td>首仓</td><td class="num">$2.15</td><td class="num">40%</td><td>FV $2.70的80%</td></tr>
+        <tr><td>二仓</td><td class="num">$1.90</td><td class="num">35%</td><td>FV $2.70的70%</td></tr>
+        <tr><td>三仓</td><td class="num">$1.70</td><td class="num">25%</td><td>深度折价加仓</td></tr>
       </tbody>
     </table></div>
 
     <h3>卖出信号</h3>
     <ul>
-      <li><strong>止盈</strong>：$3.20（减仓30%）→ $3.60（减仓30%）→ $4.00（清仓）</li>
+      <li><strong>止盈</strong>：$2.70（减仓30%）→ $3.00（减仓30%）→ $3.50（清仓）</li>
       <li><strong>基本面恶化信号</strong>：连续2个季度Non-GAAP营业亏损、管理层减持、现金被大规模非生产性消耗</li>
     </ul>
 
